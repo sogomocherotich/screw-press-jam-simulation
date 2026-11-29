@@ -39,10 +39,7 @@ the sequence runs twice, and the machine then recovers fully.
 
 The ramped restart keeps the resume current spike under 6 A, compared with
 about 12.1 A for an abrupt restart in an earlier version of the model.
-
-**These numbers come from a model, not the machine.** The motor and jam
-parameters are illustrative, and the model assumes that reversing clears the
-jam. Testing that assumption is the purpose of the rig experiment.
+ The motor and jam parameters are illustrative, and the model assumes that reversing clears the jam. Testing that assumption is the purpose of the rig experiment.
 
 ### Rig results
 *To be added as experiments are completed.*
