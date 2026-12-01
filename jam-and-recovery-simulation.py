@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 R, kt, ke = 1.0, 0.05, 0.05      # ohm, N.m/A, V.s/rad
 J, b = 0.002, 0.0005             # inertia, viscous friction
 VNOM, T0 = 12.0, 0.02            # supply voltage, normal load torque
-dt = 0.002                       # small step: load torque is stiff near w = 0 (0.01 can chatter)
+dt = 0.002                       # small step
 t = np.arange(0, 60, dt)
 
 I_NOM, W_NOM = 2.33, 193.0       # healthy current / speed
